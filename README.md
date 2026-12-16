@@ -22,7 +22,7 @@
 
 | Project | Platform | Highlights |
 | :--- | :---: | :--- |
-| **[ascend-model-agent-course](https://gitcode.com/ryan12135/ascend-model-agent-course)** | GitCode | Full-stack engineering curriculum for `Ascend/model-agent`: MoFix parallel DAG workflows, zero-downtime Qdrant RAG hot-reload, Tier 1 (90-score) Skill engineering, and 4 CPU-runnable labs with automated verification. |
+| **[ascend-model-agent-course](https://github.com/RyanH12135/ascend-model-agent-course)** | GitHub / [GitCode](https://gitcode.com/ryan12135/ascend-model-agent-course) | Full-stack engineering curriculum for `Ascend/model-agent`: MoFix parallel DAG workflows, zero-downtime Qdrant RAG hot-reload, Tier 1 (90-score) Skill engineering, and 4 CPU-runnable labs with automated verification. |
 | **[Ascend/model-agent Contributions](https://gitcode.com/ryan12135/model-agent)** | GitCode | 13+ feature & fix branches covering DAG workflow engine hardening, serving preflight guardrails, Ascend deployment self-healing, and RAG reliability fixes. |
 | **[xiaopeng-agent](https://github.com/RyanH12135/xiaopeng-agent)** | GitHub | Dual-planner (LangGraph + DeepSeek LLM / deterministic rule fallback) AI mobility service agent featuring a 5-level Safety Gate, 13 tools, real-time WebSocket HUD, Docker deployment, and **118 passing tests**. |
 | **[video-agent](https://github.com/RyanH12135/video-agent)** | GitHub | Multi-stage AI video director & generation workflow orchestrating storyboard planning, pipeline execution, and interactive workbench tooling. |
